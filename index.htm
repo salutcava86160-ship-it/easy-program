@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Easy Program — Accueil</title>
+  <meta name="description" content="Easy Program — Programmes, formations et accompagnement. Découvrez nos offres et contactez-nous pour une démo gratuite.">
+  <meta property="og:title" content="Easy Program — Accueil">
+  <meta property="og:description" content="Programmes et accompagnement pour débutants et pros. Inscription facile, support dédié.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/favicon.ico">
+  <style>
+    :root{--bg:#0f1724;--card:#071427;--accent:#06b6d4;--accent2:#7c3aed;--muted:#9fb0c8;--text:#e6eef8}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;color:var(--text);background:linear-gradient(180deg,#071026 0%, #07162a 100%);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+    nav{display:flex;gap:18px;align-items:center}
+    .cta{background:var(--accent);color:#022;padding:10px 14px;border-radius:10px;font-weight:700}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:28px 0}
+    .hero h1{font-size:clamp(28px,5vw,44px);margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px;line-height:1.6}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:16px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
+    .feature{padding:14px;border-radius:12px;background:rgba(255,255,255,0.02)}
+    .feature h3{margin:0 0 8px;font-size:16px}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+
+    .programs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:12px}
+    .program{border-radius:12px;padding:14px;background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+
+    .testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+
+    footer{margin-top:36px;padding:20px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(255,255,255,0.03)}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      nav{display:none}
+    }
+
+    a:focus,button:focus,input:focus,textarea:focus{outline:3px solid rgba(6,182,212,0.14);outline-offset:3px}
+
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea,select{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:var(--text)}
+    button{background:var(--accent);border:none;padding:10px 12px;border-radius:8px;font-weight:700;cursor:pointer}
+
+    .small{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" aria-label="Easy Program">
+        <div class="logo" aria-hidden="true">EP</div>
+        <div>
+          <div style="font-weight:800">Easy Program</div>
+          <div style="font-size:13px;color:var(--muted)">Apprends. Progresse. Réussis.</div>
+        </div>
+      </div>
+      <nav aria-label="Navigation principale">
+        <a href="#programmes">Programmes</a>
+        <a href="#avantages">Avantages</a>
+        <a href="#temoignages">Témoignages</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#contact">Inscription</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">Formations et programmes faciles pour tous</h1>
+          <p>Easy Program propose des parcours pas à pas — pour débutants et niveaux avancés — autour du développement, de la productivité et des compétences numériques. Choisis un programme, suis les leçons et obtiens un certificat.</p>
+
+          <div class="grid">
+            <div class="feature card">
+              <h3>Parcours guidés</h3>
+              <p>Leçons structurées, exercices pratiques et support dédié.</p>
+            </div>
+            <div class="feature card">
+              <h3>Certification</h3>
+              <p>Obtiens une attestation à la fin de chaque programme.</p>
+            </div>
+            <div class="feature card">
+              <h3>Communauté</h3>
+              <p>Accès à un forum privé et sessions live mensuelles.</p>
+            </div>
+            <div class="feature card">
+              <h3>Assistance</h3>
+              <p>Support par email et chat pour t'aider à avancer.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card" aria-label="Inscription rapide">
+          <h2 style="margin-top:0">Inscris-toi pour une démo</h2>
+          <p class="small">Reçois un aperçu gratuit d'un module par email.</p>
+          <!-- Formulaire réel : envoi via formsubmit.co vers l'email demandé -->
+          <form id="signup" action="https://formsubmit.co/salutcava86160@gmail.com" method="POST">
+            <!-- Formsubmit: disable captcha, customize subject and redirect -->
+            <input type="hidden" name="_subject" value="[Easy Program] Nouvelle demande de démo">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://easy-program.my.canva.site/merci">
+
+            <input type="text" name="name" id="name" placeholder="Ton prénom" required>
+            <input type="email" name="email" id="email" placeholder="Ton email" required>
+            <select name="program" id="program">
+              <option value="intro">Introduction au dev</option>
+              <option value="productivite">Productivité & outils</option>
+              <option value="web">Web avancé</option>
+            </select>
+            <button type="submit">Recevoir la démo</button>
+          </form>
+          <p class="small" style="margin-top:8px">Après ta première soumission, Formsubmit.co t'enverra un email de confirmation pour activer l'envoi vers notre adresse. C'est gratuit et rapide.</p>
+        </aside>
+      </section>
+
+      <section id="programmes" class="card" aria-labelledby="prog-title" style="margin-top:18px">
+        <h2 id="prog-title">Nos programmes populaires</h2>
+        <p class="small">Choisis un parcours selon ton objectif — apprentissage progressif, projets réels et soutien.</p>
+        <div class="programs">
+          <div class="program">
+            <h3>Introduction au développement</h3>
+            <p class="small">8 semaines — projet final inclus</p>
+            <ul class="small">
+              <li>HTML, CSS, JavaScript</li>
+              <li>1 projet guidé</li>
+              <li>Certificat</li>
+            </ul>
+            <div style="margin-top:10px"><button onclick="enroll('Introduction au développement')">S'inscrire</button></div>
+          </div>
+
+          <div class="program">
+            <h3>Web avancé</h3>
+            <p class="small">10 semaines — frameworks modernes</p>
+            <ul class="small">
+              <li>React / Vue</li>
+              <li>APIs & Auth</li>
+              <li>Déploiement</li>
+            </ul>
+            <div style="margin-top:10px"><button onclick="enroll('Web avancé')">S'inscrire</button></div>
+          </div>
+
+          <div class="program">
+            <h3>Productivité & outils</h3>
+            <p class="small">4 semaines — workflow pro</p>
+            <ul class="small">
+              <li>Git & collaboration</li>
+              <li>Automatisation</li>
+              <li>Conseils carrière</li>
+            </ul>
+            <div style="margin-top:10px"><button onclick="enroll('Productivité & outils')">S'inscrire</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="avantages" class="card" style="margin-top:18px" aria-labelledby="av-title">
+        <h2 id="av-title">Pourquoi choisir Easy Program ?</h2>
+        <div class="grid">
+          <div class="feature">
+            <h3>Progression claire</h3>
+            <p>Chaque module construit sur le précédent pour garantir l'apprentissage.</p>
+          </div>
+          <div class="feature">
+            <h3>Support humain</h3>
+            <p>Des mentors disponibles pour te guider.</p>
+          </div>
+          <div class="feature">
+            <h3>Projets réels</h3>
+            <p>Travaille sur des cas concrets pour ton portfolio.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="temoignages" class="card" style="margin-top:18px">
+        <h2>Témoignages</h2>
+        <div class="testimonials">
+          <div class="feature">
+            <strong>Camille — Étudiante</strong>
+            <p class="small">"Grâce à Easy Program j'ai construit mon premier site et trouvé un stage."</p>
+          </div>
+          <div class="feature">
+            <strong>Youssef — Développeur junior</strong>
+            <p class="small">"Les projets sont super concrets et le mentorat m'a beaucoup aidé."</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="card" style="margin-top:18px">
+        <h2>FAQ</h2>
+        <details><summary>Comment m'inscrire ?</summary><p class="small">Clique sur S'inscrire sur le programme choisi et remplis le formulaire.</p></details>
+        <details><summary>Y a-t-il une certification ?</summary><p class="small">Oui, un certificat est délivré après validation du projet final.</p></details>
+      </section>
+
+      <section id="contact" class="card" style="margin-top:18px" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p class="small">Questions ? Envoie-nous un message ou réserve une démo.</p>
+
+        <!-- Formulaire contact réel : envoi vers l'email demandé via formsubmit.co -->
+        <form id="contact-form" action="https://formsubmit.co/salutcava86160@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="[Easy Program] Nouveau message de contact">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://easy-program.my.canva.site/merci-contact">
+
+          <input type="text" name="fullname" placeholder="Nom complet" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <input type="text" name="subject" placeholder="Sujet">
+          <textarea name="message" rows="5" placeholder="Ton message..."></textarea>
+          <div style="display:flex;gap:10px;align-items:center;margin-top:8px">
+            <button type="submit">Envoyer</button>
+            <button type="button" onclick="downloadHTML()">Télécharger HTML</button>
+          </div>
+        </form>
+
+        <p class="small" style="margin-top:10px">Ou écris-nous directement : <a href="mailto:salutcava86160@gmail.com">salutcava86160@gmail.com</a></p>
+        <p class="small" style="margin-top:6px">Remarque : Formsubmit.co enverra d'abord un email de confirmation à l'adresse <strong>salutcava86160@gmail.com</strong> pour activer les envois. Une fois activé, les formulaires enverront bien les emails.</p>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <span id="year"></span> Easy Program — Tous droits réservés</div>
+        <div style="color:var(--muted)">Mentions légales · Politique de confidentialité</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Les formulaires utilisent maintenant formsubmit.co pour envoyer des emails réels.
+    // Si tu veux une solution sans intermédiaire (backend personnel), dis-le moi et je te fournis
+    // un exemple Node/Express ou Google Apps Script pour envoyer les messages.
+
+    function enroll(program){
+      const email = prompt('Entre ton email pour t\'inscrire au programme "' + program + '" :');
+      if(email){
+        // Envoi via Formsubmit en créant un formulaire temporaire côté client
+        const form = document.createElement('form');
+        form.action = 'https://formsubmit.co/salutcava86160@gmail.com';
+        form.method = 'POST';
+        form.style.display = 'none';
+        form.innerHTML = `
+          <input type="hidden" name="_subject" value="[Easy Program] Inscription via bouton rapide">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="program" value="${program}">
+          <input type="hidden" name="email" value="${email}">
+        `;
+        document.body.appendChild(form);
+        form.submit();
+        setTimeout(()=>form.remove(),2000);
+        alert('Ton inscription rapide a été envoyée — tu recevras une confirmation si nécessaire.');
+      }
+    }
+
+    function downloadHTML(){
+      const blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'easyprogram-accueil.html';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }
+  </script>
+</body>
+</html>
